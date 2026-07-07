@@ -1,0 +1,6 @@
+{
+  "name": "Plan2Cube",
+  "description": "Convert 2D architectural floor plans (CAD exports or rough sketches) into exportable 3D models (.glb/.gltf/.obj) using a two-stage vision AI pipeline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
